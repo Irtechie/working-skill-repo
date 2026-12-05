@@ -116,7 +116,16 @@ DDR is shorthand for that decision pattern, not a separate command or artifact
 created by `kb-plan`. Planning records difficulty and proof; execution discovers
 the live catalog and chooses from evidence.
 
-![KB difficulty-driven model selection](docs/assets/kb-model-selection.png)
+KB is a map-first router over specialized lanes, not one fixed pipeline. The
+interactive guide covers direct answers, `kb-fix`, `kb-troubleshoot`,
+`kb-research`, architecture deepening, `kb-brainstorm`, `kb-plan`, `kb-work`,
+`kb-complete`, `kb-task`, `kb-goal`, `kb-epic`, and compact/handoff recovery.
+Vertical slicing, dependency DAGs, context packets, proof contracts, HITL, and
+ready sets are expanded inside the `kb-plan` / `kb-work` branch.
+
+[![KB major workflow route explorer](docs/assets/kb-model-selection.png)](docs/assets/interactive/kb-major-workflow.html)
+
+_Click the image to walk every major route step by step._
 
 The model labels in the diagram are illustrative snapshots. They are not a
 durable shared catalog. A new user can use KB with zero model setup because the
@@ -156,7 +165,10 @@ planned at medium but is settled, bounded, and objectively provable, an enabled
 pilot may try exactly one dispatch-qualified next-lower-tier worker. It is not a
 general instruction to use cheaper models for all code.
 
-![Adaptive Model Routing workflow](docs/assets/kb-routing-workflow.png)
+[![Adaptive Model Routing workflow](docs/assets/kb-routing-workflow.png)](docs/assets/interactive/kb-amr-workflow.html)
+
+_Click the image to walk the optional AMR attempt, proof, and fail-closed
+correction paths._
 
 Good candidates include a narrow code fix or implementation of an approved HTML
 design with browser assertions. Philosophy, speculative product/design work,
@@ -481,7 +493,10 @@ generalized CE review skill.
 
 The workflow keeps memory in files so sessions can stay short.
 
-![KB memory loop](docs/assets/kb-memory-loop.png)
+[![KB project memory and fresh-session recovery loop](docs/assets/kb-memory-loop.png)](docs/assets/interactive/kb-memory-loop.html)
+
+_Click the image to walk project-root lookup, active state, handoffs, ephemeral
+proof, memory refresh, scoped learning, and the next fresh session._
 
 Required consuming-project memory:
 
