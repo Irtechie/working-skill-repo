@@ -35,6 +35,9 @@ For each item, choose one:
 
 Ask the user only when priority, product intent, risk acceptance, or deletion is
 a real human decision. Otherwise update the board directly.
+After updating `todo.md`, refresh the cross-repo board: if `KB_BOARD_DIR`
+(default `D:\Repos\Dashboard`) holds `cmd/board`, run `go run ./cmd/board`
+there. A failed refresh never fails triage; say it was not refreshed.
 
 ## Output
 

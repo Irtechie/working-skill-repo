@@ -33,6 +33,9 @@ of `todo.md` so the active board stays small.
    next action.
 4. Prefer one concise row or bullet. Create a new section only when the board has
    no natural home.
+5. Refresh the cross-repo board: if `KB_BOARD_DIR` (default`
+   `D:\Repos\Dashboard`) holds `cmd/board`, run `go run ./cmd/board` there. A
+   failed refresh never fails the todo write; say it was not refreshed.
 
 Create a durable todo when work survives this turn, has dependencies, requires
 prioritization, or must be visible to the next fresh session. Use the platform

@@ -145,6 +145,8 @@ reason.
 ## Execute One Slice
 
 1. Re-read the board and acquire/renew the slice lease.
+   When setting the slice `in_progress`, also write `started_on: "<COMPUTERNAME>"`
+   on that manifest slice unless one is already set.
 2. Load `references/execution-prompt.md`; for plan-run worktrees also load
    `references/worktree-isolation.md`.
 3. Verify affected regression snapshots.
@@ -161,6 +163,9 @@ reason.
 9. Compare actual diff to forecast and record discovered/unused paths.
 10. Write `slice-<id>-to-done`, board/manifest status, proof receipt, and memory
     impact in the same accepted slice commit.
+    Cross-repo board: after any slice status write, if `KB_BOARD_DIR`
+    (default `D:\Repos\Dashboard`) holds `cmd/board`, run `go run ./cmd/board`
+    there. A failed refresh never fails the slice; say it was not refreshed.
 11. Advance the plan-worktree receipt, then release the slice lease.
 
 ### Functional Proof
