@@ -146,7 +146,8 @@ reason.
 
 1. Re-read the board and acquire/renew the slice lease.
    When setting the slice `in_progress`, also write `started_on: "<COMPUTERNAME>"`
-   on that manifest slice unless one is already set.
+   and `started_by: "<copilot|codex|claude|local|agent127>"` (the app running
+   this session) on that manifest slice unless they are already set.
 2. Load `references/execution-prompt.md`; for plan-run worktrees also load
    `references/worktree-isolation.md`.
 3. Verify affected regression snapshots.
